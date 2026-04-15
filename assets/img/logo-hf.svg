@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 90" role="img" aria-label="HF Loc">
+  <defs>
+    <style>
+      .hf { font-family: 'Oswald', 'Bahnschrift', 'Arial Black', sans-serif; font-weight: 700; }
+      .loc { font-family: 'Oswald', 'Bahnschrift', 'Arial', sans-serif; font-weight: 600; letter-spacing: 2px; }
+      .slash { fill: #FC0000; }
+      .bar { fill: #FC0000; }
+    </style>
+  </defs>
+  <!-- Red diagonal accent bar -->
+  <polygon class="slash" points="118,8 132,8 122,82 108,82" />
+  <!-- "HF" in white bold -->
+  <text x="10" y="68" class="hf" font-size="72" fill="#FFFFFF">HF</text>
+  <!-- "LOC" in red -->
+  <text x="140" y="55" class="loc" font-size="32" fill="#FC0000">LOC</text>
+  <!-- Small tag "aluguel" -->
+  <rect class="bar" x="140" y="66" width="70" height="3" />
+  <text x="140" y="84" class="loc" font-size="11" fill="#E8E8E8" letter-spacing="3">ALUGUEL</text>
+</svg>
